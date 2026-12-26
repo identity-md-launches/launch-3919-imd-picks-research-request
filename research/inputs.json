@@ -1,0 +1,3245 @@
+{
+  "as_of_utc": "2026-12-26T18:55:19Z",
+  "sources": {
+    "nhl_xg": "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv",
+    "nhl_goalies": "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/goalies.csv",
+    "nfl_standings": "https://site.api.espn.com/apis/v2/sports/football/nfl/standings?season=2026",
+    "nba_standings": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings?season=2027"
+  },
+  "nhl_teams": {
+    "CBJ": {
+      "games_played": 36.0,
+      "xGoalsFor": 104.31,
+      "xGoalsAgainst": 116.98,
+      "goalsFor": 97.0,
+      "goalsAgainst": 116.0,
+      "five_xgf": 75.7,
+      "five_xga": 82.74
+    },
+    "TOR": {
+      "games_played": 39.0,
+      "xGoalsFor": 110.5,
+      "xGoalsAgainst": 130.56,
+      "goalsFor": 108.0,
+      "goalsAgainst": 131.0,
+      "five_xgf": 72.39,
+      "five_xga": 80.72
+    },
+    "CHI": {
+      "games_played": 36.0,
+      "xGoalsFor": 98.12,
+      "xGoalsAgainst": 125.9,
+      "goalsFor": 90.0,
+      "goalsAgainst": 137.0,
+      "five_xgf": 64.5,
+      "five_xga": 81.85
+    },
+    "BOS": {
+      "games_played": 37.0,
+      "xGoalsFor": 114.91,
+      "xGoalsAgainst": 124.29,
+      "goalsFor": 122.0,
+      "goalsAgainst": 119.0,
+      "five_xgf": 78.69,
+      "five_xga": 76.85
+    },
+    "PHI": {
+      "games_played": 39.0,
+      "xGoalsFor": 116.46,
+      "xGoalsAgainst": 118.77,
+      "goalsFor": 107.0,
+      "goalsAgainst": 122.0,
+      "five_xgf": 74.29,
+      "five_xga": 83.38
+    },
+    "VAN": {
+      "games_played": 39.0,
+      "xGoalsFor": 99.22,
+      "xGoalsAgainst": 143.88,
+      "goalsFor": 101.0,
+      "goalsAgainst": 165.0,
+      "five_xgf": 64.52,
+      "five_xga": 93.82
+    },
+    "FLA": {
+      "games_played": 37.0,
+      "xGoalsFor": 120.59,
+      "xGoalsAgainst": 118.54,
+      "goalsFor": 123.0,
+      "goalsAgainst": 108.0,
+      "five_xgf": 69.01,
+      "five_xga": 70.3
+    },
+    "SEA": {
+      "games_played": 36.0,
+      "xGoalsFor": 97.43,
+      "xGoalsAgainst": 123.41,
+      "goalsFor": 120.0,
+      "goalsAgainst": 133.0,
+      "five_xgf": 65.95,
+      "five_xga": 83.75
+    },
+    "NJD": {
+      "games_played": 38.0,
+      "xGoalsFor": 134.46,
+      "xGoalsAgainst": 107.3,
+      "goalsFor": 150.0,
+      "goalsAgainst": 106.0,
+      "five_xgf": 85.54,
+      "five_xga": 73.04
+    },
+    "NYR": {
+      "games_played": 38.0,
+      "xGoalsFor": 120.44,
+      "xGoalsAgainst": 122.03,
+      "goalsFor": 106.0,
+      "goalsAgainst": 119.0,
+      "five_xgf": 76.23,
+      "five_xga": 75.85
+    },
+    "VGK": {
+      "games_played": 38.0,
+      "xGoalsFor": 131.06,
+      "xGoalsAgainst": 112.91,
+      "goalsFor": 127.0,
+      "goalsAgainst": 109.0,
+      "five_xgf": 79.63,
+      "five_xga": 72.4
+    },
+    "OTT": {
+      "games_played": 38.0,
+      "xGoalsFor": 119.69,
+      "xGoalsAgainst": 108.31,
+      "goalsFor": 120.0,
+      "goalsAgainst": 104.0,
+      "five_xgf": 75.97,
+      "five_xga": 65.41
+    },
+    "MTL": {
+      "games_played": 38.0,
+      "xGoalsFor": 122.13,
+      "xGoalsAgainst": 123.25,
+      "goalsFor": 109.0,
+      "goalsAgainst": 115.0,
+      "five_xgf": 79.5,
+      "five_xga": 73.81
+    },
+    "WPG": {
+      "games_played": 39.0,
+      "xGoalsFor": 125.95,
+      "xGoalsAgainst": 133.28,
+      "goalsFor": 118.0,
+      "goalsAgainst": 121.0,
+      "five_xgf": 81.81,
+      "five_xga": 88.69
+    },
+    "UTA": {
+      "games_played": 39.0,
+      "xGoalsFor": 130.41,
+      "xGoalsAgainst": 112.9,
+      "goalsFor": 122.0,
+      "goalsAgainst": 128.0,
+      "five_xgf": 87.07,
+      "five_xga": 72.11
+    },
+    "EDM": {
+      "games_played": 39.0,
+      "xGoalsFor": 118.52,
+      "xGoalsAgainst": 113.28,
+      "goalsFor": 139.0,
+      "goalsAgainst": 102.0,
+      "five_xgf": 65.34,
+      "five_xga": 71.94
+    },
+    "MIN": {
+      "games_played": 39.0,
+      "xGoalsFor": 138.21,
+      "xGoalsAgainst": 103.35,
+      "goalsFor": 135.0,
+      "goalsAgainst": 105.0,
+      "five_xgf": 83.75,
+      "five_xga": 69.04
+    },
+    "NYI": {
+      "games_played": 37.0,
+      "xGoalsFor": 106.46,
+      "xGoalsAgainst": 128.03,
+      "goalsFor": 108.0,
+      "goalsAgainst": 103.0,
+      "five_xgf": 77.92,
+      "five_xga": 82.98
+    },
+    "CGY": {
+      "games_played": 38.0,
+      "xGoalsFor": 107.21,
+      "xGoalsAgainst": 137.82,
+      "goalsFor": 94.0,
+      "goalsAgainst": 138.0,
+      "five_xgf": 76.79,
+      "five_xga": 92.91
+    },
+    "PIT": {
+      "games_played": 37.0,
+      "xGoalsFor": 120.2,
+      "xGoalsAgainst": 121.92,
+      "goalsFor": 112.0,
+      "goalsAgainst": 126.0,
+      "five_xgf": 83.46,
+      "five_xga": 78.19
+    },
+    "LAK": {
+      "games_played": 35.0,
+      "xGoalsFor": 107.58,
+      "xGoalsAgainst": 106.71,
+      "goalsFor": 108.0,
+      "goalsAgainst": 116.0,
+      "five_xgf": 69.16,
+      "five_xga": 69.16
+    },
+    "ANA": {
+      "games_played": 39.0,
+      "xGoalsFor": 120.75,
+      "xGoalsAgainst": 124.69,
+      "goalsFor": 140.0,
+      "goalsAgainst": 141.0,
+      "five_xgf": 76.04,
+      "five_xga": 87.31
+    },
+    "TBL": {
+      "games_played": 37.0,
+      "xGoalsFor": 124.65,
+      "xGoalsAgainst": 108.47,
+      "goalsFor": 115.0,
+      "goalsAgainst": 107.0,
+      "five_xgf": 82.2,
+      "five_xga": 70.67
+    },
+    "CAR": {
+      "games_played": 36.0,
+      "xGoalsFor": 143.81,
+      "xGoalsAgainst": 93.46,
+      "goalsFor": 143.0,
+      "goalsAgainst": 76.0,
+      "five_xgf": 96.18,
+      "five_xga": 65.41
+    },
+    "WSH": {
+      "games_played": 34.0,
+      "xGoalsFor": 117.03,
+      "xGoalsAgainst": 109.8,
+      "goalsFor": 121.0,
+      "goalsAgainst": 112.0,
+      "five_xgf": 84.14,
+      "five_xga": 66.6
+    },
+    "DET": {
+      "games_played": 37.0,
+      "xGoalsFor": 115.19,
+      "xGoalsAgainst": 114.04,
+      "goalsFor": 99.0,
+      "goalsAgainst": 112.0,
+      "five_xgf": 75.72,
+      "five_xga": 77.62
+    },
+    "BUF": {
+      "games_played": 37.0,
+      "xGoalsFor": 121.39,
+      "xGoalsAgainst": 122.43,
+      "goalsFor": 121.0,
+      "goalsAgainst": 119.0,
+      "five_xgf": 80.14,
+      "five_xga": 78.47
+    },
+    "SJS": {
+      "games_played": 40.0,
+      "xGoalsFor": 119.25,
+      "xGoalsAgainst": 138.39,
+      "goalsFor": 113.0,
+      "goalsAgainst": 146.0,
+      "five_xgf": 74.85,
+      "five_xga": 84.27
+    },
+    "COL": {
+      "games_played": 36.0,
+      "xGoalsFor": 128.78,
+      "xGoalsAgainst": 100.03,
+      "goalsFor": 137.0,
+      "goalsAgainst": 101.0,
+      "five_xgf": 82.0,
+      "five_xga": 66.8
+    },
+    "NSH": {
+      "games_played": 37.0,
+      "xGoalsFor": 119.64,
+      "xGoalsAgainst": 113.84,
+      "goalsFor": 118.0,
+      "goalsAgainst": 106.0,
+      "five_xgf": 78.75,
+      "five_xga": 83.88
+    },
+    "STL": {
+      "games_played": 39.0,
+      "xGoalsFor": 122.99,
+      "xGoalsAgainst": 129.53,
+      "goalsFor": 129.0,
+      "goalsAgainst": 125.0,
+      "five_xgf": 84.93,
+      "five_xga": 86.85
+    },
+    "DAL": {
+      "games_played": 36.0,
+      "xGoalsFor": 114.03,
+      "xGoalsAgainst": 103.22,
+      "goalsFor": 111.0,
+      "goalsAgainst": 95.0,
+      "five_xgf": 71.52,
+      "five_xga": 66.87
+    }
+  },
+  "nhl_goalies": {
+    "Igor Shesterkin": {
+      "team": "NYR",
+      "games": 5,
+      "minutes": 267.68333333333334,
+      "gsax": 4.96
+    },
+    "Jake Oettinger": {
+      "team": "DAL",
+      "games": 28,
+      "minutes": 1638.5666666666666,
+      "gsax": 15.13
+    },
+    "Linus Ullmark": {
+      "team": "OTT",
+      "games": 23,
+      "minutes": 1349.2666666666667,
+      "gsax": 13.99
+    },
+    "Alex Nedeljkovic": {
+      "team": "SJS",
+      "games": 16,
+      "minutes": 933.1333333333333,
+      "gsax": -2.29
+    },
+    "Ilya Sorokin": {
+      "team": "NYI",
+      "games": 26,
+      "minutes": 1491.35,
+      "gsax": 18.1
+    },
+    "Karel Vejmelka": {
+      "team": "UTA",
+      "games": 27,
+      "minutes": 1574.3333333333333,
+      "gsax": -4.66
+    },
+    "Jeremy Swayman": {
+      "team": "BOS",
+      "games": 27,
+      "minutes": 1564.75,
+      "gsax": -4.84
+    },
+    "Connor Hellebuyck": {
+      "team": "NJD",
+      "games": 21,
+      "minutes": 1212.3333333333333,
+      "gsax": 7.84
+    },
+    "Jonas Johansson": {
+      "team": "OTT",
+      "games": 4,
+      "minutes": 208.58333333333334,
+      "gsax": -3.97
+    },
+    "Jet Greaves": {
+      "team": "CBJ",
+      "games": 19,
+      "minutes": 1026.4833333333333,
+      "gsax": -3.02
+    },
+    "John Gibson": {
+      "team": "DET",
+      "games": 19,
+      "minutes": 1013.2,
+      "gsax": -10.87
+    },
+    "Nikita Tolopilo": {
+      "team": "VAN",
+      "games": 2,
+      "minutes": 72.73333333333333,
+      "gsax": 0.92
+    },
+    "Andrei Vasilevskiy": {
+      "team": "TBL",
+      "games": 26,
+      "minutes": 1528.2,
+      "gsax": 6.03
+    },
+    "Adin Hill": {
+      "team": "VGK",
+      "games": 19,
+      "minutes": 1103.4,
+      "gsax": 6.27
+    },
+    "Dustin Wolf": {
+      "team": "CGY",
+      "games": 23,
+      "minutes": 1324.2833333333333,
+      "gsax": -3.14
+    },
+    "Carter Hart": {
+      "team": "VGK",
+      "games": 20,
+      "minutes": 1208.8,
+      "gsax": -1.82
+    },
+    "Joonas Korpisalo": {
+      "team": "NYR",
+      "games": 12,
+      "minutes": 701.9833333333333,
+      "gsax": -1.17
+    },
+    "Mads Sogaard": {
+      "team": "TBL",
+      "games": 1,
+      "minutes": 58.0,
+      "gsax": -0.72
+    },
+    "Kevin Lankinen": {
+      "team": "VAN",
+      "games": 15,
+      "minutes": 751.3166666666667,
+      "gsax": -15.4
+    },
+    "Logan Thompson": {
+      "team": "WSH",
+      "games": 27,
+      "minutes": 1522.4166666666667,
+      "gsax": 1.79
+    },
+    "Justus Annunen": {
+      "team": "NSH",
+      "games": 11,
+      "minutes": 521.7666666666667,
+      "gsax": -3.09
+    },
+    "Michal Postava": {
+      "team": "DET",
+      "games": 7,
+      "minutes": 343.0,
+      "gsax": 6.8
+    },
+    "Jesper Wallstedt": {
+      "team": "MIN",
+      "games": 32,
+      "minutes": 1889.3833333333334,
+      "gsax": 7.38
+    },
+    "Laurent Brossoit": {
+      "team": "ANA",
+      "games": 8,
+      "minutes": 474.96666666666664,
+      "gsax": -1.41
+    },
+    "Aleksei Kolosov": {
+      "team": "PHI",
+      "games": 1,
+      "minutes": 60.0,
+      "gsax": 1.47
+    },
+    "Arvid Soderblom": {
+      "team": "CHI",
+      "games": 5,
+      "minutes": 269.78333333333336,
+      "gsax": -6.12
+    },
+    "Nico Daws": {
+      "team": "WPG",
+      "games": 16,
+      "minutes": 854.4833333333333,
+      "gsax": 5.61
+    },
+    "Samuel Ersson": {
+      "team": "OTT",
+      "games": 14,
+      "minutes": 722.5,
+      "gsax": -3.25
+    },
+    "Darcy Kuemper": {
+      "team": "LAK",
+      "games": 21,
+      "minutes": 1193.2166666666667,
+      "gsax": -8.31
+    },
+    "Sergei Murashov": {
+      "team": "PIT",
+      "games": 16,
+      "minutes": 965.6666666666666,
+      "gsax": -1.58
+    },
+    "James Reimer": {
+      "team": "NYR",
+      "games": 1,
+      "minutes": 20.0,
+      "gsax": -1.97
+    },
+    "Joey Daccord": {
+      "team": "SEA",
+      "games": 19,
+      "minutes": 895.1666666666666,
+      "gsax": -6.99
+    },
+    "Matt Murray": {
+      "team": "NSH",
+      "games": 1,
+      "minutes": 64.95,
+      "gsax": 0.83
+    },
+    "Casey DeSmith": {
+      "team": "DAL",
+      "games": 10,
+      "minutes": 531.4166666666666,
+      "gsax": -6.24
+    },
+    "Stuart Skinner": {
+      "team": "WPG",
+      "games": 26,
+      "minutes": 1469.9833333333333,
+      "gsax": 5.01
+    },
+    "Lukas Dostal": {
+      "team": "ANA",
+      "games": 19,
+      "minutes": 1004.7333333333333,
+      "gsax": -12.9
+    },
+    "Semyon Varlamov": {
+      "team": "NYI",
+      "games": 14,
+      "minutes": 748.3666666666667,
+      "gsax": 8.19
+    },
+    "Anton Forsberg": {
+      "team": "LAK",
+      "games": 15,
+      "minutes": 846.8833333333333,
+      "gsax": -1.48
+    },
+    "Pyotr Kochetkov": {
+      "team": "CAR",
+      "games": 21,
+      "minutes": 1262.6833333333334,
+      "gsax": 11.7
+    },
+    "Joel Hofer": {
+      "team": "STL",
+      "games": 28,
+      "minutes": 1683.5333333333333,
+      "gsax": 19.69
+    },
+    "Nikke Kokko": {
+      "team": "SEA",
+      "games": 4,
+      "minutes": 191.76666666666668,
+      "gsax": -1.48
+    },
+    "Akira Schmid": {
+      "team": "FLA",
+      "games": 14,
+      "minutes": 823.2833333333333,
+      "gsax": 1.31
+    },
+    "Alex Lyon": {
+      "team": "BUF",
+      "games": 5,
+      "minutes": 271.0,
+      "gsax": -1.5
+    },
+    "Cam Talbot": {
+      "team": "CBJ",
+      "games": 20,
+      "minutes": 1148.5,
+      "gsax": 4.66
+    },
+    "Jordan Binnington": {
+      "team": "STL",
+      "games": 12,
+      "minutes": 665.1166666666667,
+      "gsax": -15.82
+    },
+    "Arsenii Sergeev": {
+      "team": "CGY",
+      "games": 1,
+      "minutes": 60.0,
+      "gsax": -0.86
+    },
+    "Ville Husso": {
+      "team": "ANA",
+      "games": 16,
+      "minutes": 837.2333333333333,
+      "gsax": -3.38
+    },
+    "Spencer Knight": {
+      "team": "CHI",
+      "games": 26,
+      "minutes": 1458.2833333333333,
+      "gsax": -5.84
+    },
+    "Calvin Pickard": {
+      "team": "MIN",
+      "games": 3,
+      "minutes": 183.26666666666668,
+      "gsax": -2.24
+    },
+    "Drew Commesso": {
+      "team": "CHI",
+      "games": 8,
+      "minutes": 424.4,
+      "gsax": 2.35
+    },
+    "Jake Allen": {
+      "team": "NJD",
+      "games": 14,
+      "minutes": 832.2166666666667,
+      "gsax": -8.32
+    },
+    "Devon Levi": {
+      "team": "EDM",
+      "games": 23,
+      "minutes": 1385.35,
+      "gsax": 7.46
+    },
+    "Colten Ellis": {
+      "team": "BUF",
+      "games": 14,
+      "minutes": 769.75,
+      "gsax": 1.86
+    },
+    "Brandon Bussi": {
+      "team": "CAR",
+      "games": 15,
+      "minutes": 903.95,
+      "gsax": 5.13
+    },
+    "Arturs Silovs": {
+      "team": "PIT",
+      "games": 21,
+      "minutes": 1249.1666666666667,
+      "gsax": -5.05
+    },
+    "Mackenzie Blackwood": {
+      "team": "COL",
+      "games": 20,
+      "minutes": 1166.8833333333334,
+      "gsax": 2.27
+    },
+    "Scott Wedgewood": {
+      "team": "COL",
+      "games": 12,
+      "minutes": 698.1666666666666,
+      "gsax": -4.34
+    },
+    "Dylan Garand": {
+      "team": "NYR",
+      "games": 23,
+      "minutes": 1244.45,
+      "gsax": 3.74
+    },
+    "Jacob Fowler": {
+      "team": "MTL",
+      "games": 23,
+      "minutes": 1391.9666666666667,
+      "gsax": 10.11
+    },
+    "Carter George": {
+      "team": "LAK",
+      "games": 1,
+      "minutes": 58.75,
+      "gsax": 1.08
+    },
+    "Dan Vladar": {
+      "team": "PHI",
+      "games": 15,
+      "minutes": 902.5333333333333,
+      "gsax": -3.93
+    },
+    "Jacob Markstrom": {
+      "team": "FLA",
+      "games": 23,
+      "minutes": 1346.7166666666667,
+      "gsax": 8.52
+    },
+    "Yaroslav Askarov": {
+      "team": "SJS",
+      "games": 27,
+      "minutes": 1486.1333333333334,
+      "gsax": -2.7
+    },
+    "Tristan Jarry": {
+      "team": "EDM",
+      "games": 14,
+      "minutes": 854.0,
+      "gsax": 4.13
+    },
+    "Daniil Tarasov": {
+      "team": "DET",
+      "games": 16,
+      "minutes": 854.15,
+      "gsax": 3.12
+    },
+    "Leevi Merilinen": {
+      "team": "VAN",
+      "games": 27,
+      "minutes": 1490.8333333333333,
+      "gsax": -7.36
+    },
+    "Matt Tomkins": {
+      "team": "EDM",
+      "games": 2,
+      "minutes": 116.45,
+      "gsax": 0.01
+    },
+    "Philipp Grubauer": {
+      "team": "SEA",
+      "games": 20,
+      "minutes": 1079.9833333333333,
+      "gsax": -2.91
+    },
+    "Michael DiPietro": {
+      "team": "BOS",
+      "games": 12,
+      "minutes": 657.3166666666667,
+      "gsax": 9.81
+    },
+    "Clay Stevenson": {
+      "team": "WSH",
+      "games": 6,
+      "minutes": 325.98333333333335,
+      "gsax": -1.51
+    },
+    "Spencer Martin": {
+      "team": "NYR",
+      "games": 1,
+      "minutes": 35.35,
+      "gsax": -1.09
+    },
+    "Dennis Hildeby": {
+      "team": "TBL",
+      "games": 11,
+      "minutes": 644.2,
+      "gsax": -1.64
+    },
+    "Jakub Dobes": {
+      "team": "MTL",
+      "games": 15,
+      "minutes": 888.9833333333333,
+      "gsax": -4.74
+    },
+    "Joseph Woll": {
+      "team": "PHI",
+      "games": 23,
+      "minutes": 1377.25,
+      "gsax": -0.92
+    },
+    "Cooper Black": {
+      "team": "FLA",
+      "games": 1,
+      "minutes": 57.083333333333336,
+      "gsax": -1.01
+    },
+    "Sergei Bobrovsky": {
+      "team": "TOR",
+      "games": 20,
+      "minutes": 1196.3833333333334,
+      "gsax": -4.51
+    },
+    "Charlie Lindgren": {
+      "team": "WSH",
+      "games": 8,
+      "minutes": 438.05,
+      "gsax": -6.32
+    },
+    "Ilya Nabokov": {
+      "team": "COL",
+      "games": 5,
+      "minutes": 300.51666666666665,
+      "gsax": -0.69
+    },
+    "Juuse Saros": {
+      "team": "NSH",
+      "games": 28,
+      "minutes": 1666.1833333333334,
+      "gsax": 8.87
+    },
+    "Devin Cooley": {
+      "team": "CGY",
+      "games": 17,
+      "minutes": 890.45,
+      "gsax": 0.55
+    },
+    "Anthony Stolarz": {
+      "team": "TOR",
+      "games": 19,
+      "minutes": 1143.05,
+      "gsax": 3.66
+    },
+    "Ukko-Pekka Luukkonen": {
+      "team": "BUF",
+      "games": 21,
+      "minutes": 1189.0166666666667,
+      "gsax": 1.6
+    },
+    "Filip Gustavsson": {
+      "team": "MIN",
+      "games": 6,
+      "minutes": 285.1166666666667,
+      "gsax": -6.99
+    },
+    "Sebastian Cossa": {
+      "team": "UTA",
+      "games": 15,
+      "minutes": 775.5833333333334,
+      "gsax": -9.95
+    }
+  },
+  "nfl_teams": {
+    "BUF": {
+      "games": 15.0,
+      "pf": 29.866666666666667,
+      "pa": 21.933333333333334
+    },
+    "JAX": {
+      "games": 14.0,
+      "pf": 26.857142857142858,
+      "pa": 16.642857142857142
+    },
+    "HOU": {
+      "games": 15.0,
+      "pf": 22.733333333333334,
+      "pa": 20.6
+    },
+    "LV": {
+      "games": 14.0,
+      "pf": 24.214285714285715,
+      "pa": 29.428571428571427
+    },
+    "NYJ": {
+      "games": 14.0,
+      "pf": 21.5,
+      "pa": 23.428571428571427
+    },
+    "BAL": {
+      "games": 14.0,
+      "pf": 22.142857142857142,
+      "pa": 26.142857142857142
+    },
+    "IND": {
+      "games": 14.0,
+      "pf": 20.142857142857142,
+      "pa": 25.071428571428573
+    },
+    "TEN": {
+      "games": 14.0,
+      "pf": 20.571428571428573,
+      "pa": 28.0
+    },
+    "LAC": {
+      "games": 14.0,
+      "pf": 18.0,
+      "pa": 26.428571428571427
+    },
+    "MIA": {
+      "games": 14.0,
+      "pf": 14.928571428571429,
+      "pa": 26.5
+    },
+    "DEN": {
+      "games": 15.0,
+      "pf": 23.8,
+      "pa": 21.533333333333335
+    },
+    "CIN": {
+      "games": 14.0,
+      "pf": 26.928571428571427,
+      "pa": 22.571428571428573
+    },
+    "KC": {
+      "games": 14.0,
+      "pf": 24.142857142857142,
+      "pa": 17.071428571428573
+    },
+    "PIT": {
+      "games": 14.0,
+      "pf": 19.714285714285715,
+      "pa": 18.285714285714285
+    },
+    "NE": {
+      "games": 14.0,
+      "pf": 22.428571428571427,
+      "pa": 21.857142857142858
+    },
+    "CLE": {
+      "games": 14.0,
+      "pf": 19.142857142857142,
+      "pa": 20.0
+    },
+    "SF": {
+      "games": 14.0,
+      "pf": 30.5,
+      "pa": 19.928571428571427
+    },
+    "CAR": {
+      "games": 14.0,
+      "pf": 29.0,
+      "pa": 26.714285714285715
+    },
+    "CHI": {
+      "games": 15.0,
+      "pf": 27.066666666666666,
+      "pa": 21.133333333333333
+    },
+    "DET": {
+      "games": 14.0,
+      "pf": 28.642857142857142,
+      "pa": 22.785714285714285
+    },
+    "TB": {
+      "games": 14.0,
+      "pf": 22.571428571428573,
+      "pa": 23.071428571428573
+    },
+    "DAL": {
+      "games": 14.0,
+      "pf": 29.142857142857142,
+      "pa": 29.785714285714285
+    },
+    "ATL": {
+      "games": 14.0,
+      "pf": 18.714285714285715,
+      "pa": 25.285714285714285
+    },
+    "ARI": {
+      "games": 14.0,
+      "pf": 18.642857142857142,
+      "pa": 30.214285714285715
+    },
+    "NO": {
+      "games": 14.0,
+      "pf": 22.214285714285715,
+      "pa": 27.214285714285715
+    },
+    "PHI": {
+      "games": 15.0,
+      "pf": 18.266666666666666,
+      "pa": 25.533333333333335
+    },
+    "MIN": {
+      "games": 14.0,
+      "pf": 19.857142857142858,
+      "pa": 16.285714285714285
+    },
+    "SEA": {
+      "games": 15.0,
+      "pf": 23.933333333333334,
+      "pa": 16.333333333333332
+    },
+    "NYG": {
+      "games": 14.0,
+      "pf": 22.428571428571427,
+      "pa": 23.428571428571427
+    },
+    "LAR": {
+      "games": 15.0,
+      "pf": 22.6,
+      "pa": 19.133333333333333
+    },
+    "GB": {
+      "games": 15.0,
+      "pf": 23.733333333333334,
+      "pa": 22.333333333333332
+    },
+    "WSH": {
+      "games": 14.0,
+      "pf": 22.0,
+      "pa": 23.428571428571427
+    }
+  },
+  "nba_teams": {
+    "MIL": {
+      "games": 32.0,
+      "pf": 109.1875,
+      "pa": 119.875
+    },
+    "WSH": {
+      "games": 31.0,
+      "pf": 108.90322580645162,
+      "pa": 115.06451612903226
+    },
+    "BKN": {
+      "games": 30.0,
+      "pf": 109.83333333333333,
+      "pa": 114.16666666666667
+    },
+    "CHA": {
+      "games": 29.0,
+      "pf": 104.79310344827586,
+      "pa": 108.65517241379311
+    },
+    "TOR": {
+      "games": 30.0,
+      "pf": 111.3,
+      "pa": 112.4
+    },
+    "CHI": {
+      "games": 30.0,
+      "pf": 115.86666666666666,
+      "pa": 118.86666666666666
+    },
+    "IND": {
+      "games": 30.0,
+      "pf": 113.76666666666667,
+      "pa": 112.7
+    },
+    "CLE": {
+      "games": 31.0,
+      "pf": 115.3225806451613,
+      "pa": 116.83870967741936
+    },
+    "NY": {
+      "games": 31.0,
+      "pf": 108.61290322580645,
+      "pa": 106.80645161290323
+    },
+    "ORL": {
+      "games": 29.0,
+      "pf": 109.58620689655173,
+      "pa": 109.24137931034483
+    },
+    "DET": {
+      "games": 30.0,
+      "pf": 111.26666666666667,
+      "pa": 108.33333333333333
+    },
+    "ATL": {
+      "games": 29.0,
+      "pf": 114.24137931034483,
+      "pa": 111.44827586206897
+    },
+    "PHI": {
+      "games": 31.0,
+      "pf": 110.7741935483871,
+      "pa": 112.09677419354838
+    },
+    "MIA": {
+      "games": 31.0,
+      "pf": 117.41935483870968,
+      "pa": 117.2258064516129
+    },
+    "BOS": {
+      "games": 31.0,
+      "pf": 114.16129032258064,
+      "pa": 103.87096774193549
+    },
+    "SAC": {
+      "games": 29.0,
+      "pf": 106.79310344827586,
+      "pa": 118.72413793103448
+    },
+    "LAC": {
+      "games": 29.0,
+      "pf": 108.34482758620689,
+      "pa": 115.82758620689656
+    },
+    "NO": {
+      "games": 32.0,
+      "pf": 112.34375,
+      "pa": 118.625
+    },
+    "UTAH": {
+      "games": 31.0,
+      "pf": 111.35483870967742,
+      "pa": 117.3225806451613
+    },
+    "GS": {
+      "games": 31.0,
+      "pf": 113.06451612903226,
+      "pa": 113.80645161290323
+    },
+    "PHX": {
+      "games": 30.0,
+      "pf": 112.03333333333333,
+      "pa": 113.6
+    },
+    "OKC": {
+      "games": 31.0,
+      "pf": 113.25806451612904,
+      "pa": 110.70967741935483
+    },
+    "POR": {
+      "games": 30.0,
+      "pf": 112.86666666666666,
+      "pa": 110.36666666666666
+    },
+    "DEN": {
+      "games": 29.0,
+      "pf": 116.10344827586206,
+      "pa": 114.62068965517241
+    },
+    "DAL": {
+      "games": 29.0,
+      "pf": 114.34482758620689,
+      "pa": 111.86206896551724
+    },
+    "MIN": {
+      "games": 32.0,
+      "pf": 115.28125,
+      "pa": 108.625
+    },
+    "MEM": {
+      "games": 32.0,
+      "pf": 115.5,
+      "pa": 108.75
+    },
+    "HOU": {
+      "games": 30.0,
+      "pf": 118.23333333333333,
+      "pa": 109.03333333333333
+    },
+    "LAL": {
+      "games": 31.0,
+      "pf": 116.70967741935483,
+      "pa": 112.83870967741936
+    },
+    "SA": {
+      "games": 33.0,
+      "pf": 114.87878787878788,
+      "pa": 105.21212121212122
+    }
+  },
+  "events": [
+    {
+      "number": 1,
+      "id": "401934437",
+      "league": "mma",
+      "away": "Sean Brady",
+      "home": "Gabriel Bonfim",
+      "date": "2027-01-24T01:00Z"
+    },
+    {
+      "number": 2,
+      "id": "401937494",
+      "league": "mma",
+      "away": "Neil Magny",
+      "home": "Daniil Donchenko",
+      "date": "2027-01-24T01:00Z"
+    },
+    {
+      "number": 3,
+      "id": "401892994",
+      "league": "nhl",
+      "away": "Tampa Bay Lightning",
+      "home": "Florida Panthers",
+      "date": "2026-12-26T23:00Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892994",
+      "recent": {
+        "FLA": [
+          {
+            "opponent": "DET",
+            "date": "2026-12-13T00:00Z",
+            "margin": 0,
+            "result": "W",
+            "score": "5-4 SO"
+          },
+          {
+            "opponent": "PHI",
+            "date": "2026-12-15T00:00Z",
+            "margin": 0,
+            "result": "L",
+            "score": "4-3 SO"
+          },
+          {
+            "opponent": "BOS",
+            "date": "2026-12-16T00:00Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "4-3 OT"
+          },
+          {
+            "opponent": "CGY",
+            "date": "2026-12-19T18:00Z",
+            "margin": 3.0,
+            "result": "W",
+            "score": "4-1"
+          },
+          {
+            "opponent": "STL",
+            "date": "2026-12-22T00:00Z",
+            "margin": -2.0,
+            "result": "L",
+            "score": "7-5"
+          }
+        ],
+        "TBL": [
+          {
+            "opponent": "PIT",
+            "date": "2026-12-16T00:00Z",
+            "margin": -4.0,
+            "result": "L",
+            "score": "6-2"
+          },
+          {
+            "opponent": "CGY",
+            "date": "2026-12-18T00:00Z",
+            "margin": 1.0,
+            "result": "W",
+            "score": "4-3 OT"
+          },
+          {
+            "opponent": "TOR",
+            "date": "2026-12-20T00:00Z",
+            "margin": 4.0,
+            "result": "W",
+            "score": "5-1"
+          },
+          {
+            "opponent": "DET",
+            "date": "2026-12-20T22:00Z",
+            "margin": -3.0,
+            "result": "L",
+            "score": "4-1"
+          },
+          {
+            "opponent": "STL",
+            "date": "2026-12-23T00:00Z",
+            "margin": 0,
+            "result": "L",
+            "score": "2-1 SO"
+          }
+        ]
+      },
+      "stats": {
+        "TBL": {
+          "avgGoalsAgainst": "2.89",
+          "avgShotsAgainst": "24.9",
+          "penaltyKillPct": "77.9",
+          "powerPlayGoalsAgainst": "21",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.11",
+          "avgShots": "28.7",
+          "powerPlayGoals": "21",
+          "powerPlayPct": "18.8",
+          "shortHandedGoals": "1",
+          "penaltyMinutes": "397"
+        },
+        "FLA": {
+          "avgGoalsAgainst": "2.92",
+          "avgShotsAgainst": "26.2",
+          "penaltyKillPct": "82.4",
+          "powerPlayGoalsAgainst": "24",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.32",
+          "avgShots": "29.0",
+          "powerPlayGoals": "31",
+          "powerPlayPct": "23.3",
+          "shortHandedGoals": "2",
+          "penaltyMinutes": "491"
+        }
+      },
+      "away_code": "TBL",
+      "home_code": "FLA",
+      "injury_feed": [
+        {
+          "team": "Florida Panthers",
+          "players": []
+        },
+        {
+          "team": "Tampa Bay Lightning",
+          "players": [
+            {
+              "name": "Yanni Gourde",
+              "status": "Out",
+              "injury": "Lower Body",
+              "reported_utc": "2026-12-19T22:18Z"
+            },
+            {
+              "name": "Emil Lilleberg",
+              "status": "Injured Reserve",
+              "injury": "Lower Body",
+              "reported_utc": "2026-12-07T15:54Z"
+            },
+            {
+              "name": "Pontus Holmberg",
+              "status": "Injured Reserve",
+              "injury": "Lower Body",
+              "reported_utc": "2026-11-27T19:34Z"
+            },
+            {
+              "name": "Conor Geekie",
+              "status": "Injured Reserve",
+              "injury": "Shoulder",
+              "reported_utc": "2026-11-24T15:34Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "id": "401892996",
+      "league": "nhl",
+      "away": "New Jersey Devils",
+      "home": "Buffalo Sabres",
+      "date": "2026-12-27T00:00Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892996",
+      "recent": {
+        "BUF": [
+          {
+            "opponent": "OTT",
+            "date": "2026-12-14T19:00Z",
+            "margin": 1.0,
+            "result": "W",
+            "score": "4-3 OT"
+          },
+          {
+            "opponent": "CGY",
+            "date": "2026-12-16T00:00Z",
+            "margin": 1.0,
+            "result": "W",
+            "score": "4-3 OT"
+          },
+          {
+            "opponent": "MTL",
+            "date": "2026-12-19T00:30Z",
+            "margin": 1.0,
+            "result": "W",
+            "score": "4-3 OT"
+          },
+          {
+            "opponent": "LAK",
+            "date": "2026-12-20T23:00Z",
+            "margin": 3.0,
+            "result": "W",
+            "score": "5-2"
+          },
+          {
+            "opponent": "PIT",
+            "date": "2026-12-23T00:00Z",
+            "margin": 1.0,
+            "result": "W",
+            "score": "4-3"
+          }
+        ],
+        "NJD": [
+          {
+            "opponent": "NYR",
+            "date": "2026-12-16T00:00Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "3-2"
+          },
+          {
+            "opponent": "TOR",
+            "date": "2026-12-18T00:30Z",
+            "margin": 1.0,
+            "result": "W",
+            "score": "2-1"
+          },
+          {
+            "opponent": "BOS",
+            "date": "2026-12-19T17:00Z",
+            "margin": 3.0,
+            "result": "W",
+            "score": "5-2"
+          },
+          {
+            "opponent": "NSH",
+            "date": "2026-12-21T00:00Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "3-2"
+          },
+          {
+            "opponent": "NYR",
+            "date": "2026-12-23T00:00Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "3-2"
+          }
+        ]
+      },
+      "stats": {
+        "NJD": {
+          "avgGoalsAgainst": "2.79",
+          "avgShotsAgainst": "25.8",
+          "penaltyKillPct": "74.5",
+          "powerPlayGoalsAgainst": "24",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.95",
+          "avgShots": "31.3",
+          "powerPlayGoals": "25",
+          "powerPlayPct": "20.8",
+          "shortHandedGoals": "4",
+          "penaltyMinutes": "254"
+        },
+        "BUF": {
+          "avgGoalsAgainst": "3.22",
+          "avgShotsAgainst": "27.7",
+          "penaltyKillPct": "75.4",
+          "powerPlayGoalsAgainst": "28",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.27",
+          "avgShots": "27.1",
+          "powerPlayGoals": "16",
+          "powerPlayPct": "14.2",
+          "shortHandedGoals": "2",
+          "penaltyMinutes": "299"
+        }
+      },
+      "away_code": "NJD",
+      "home_code": "BUF",
+      "injury_feed": [
+        {
+          "team": "Buffalo Sabres",
+          "players": [
+            {
+              "name": "Jiri Kulich",
+              "status": "Out",
+              "injury": "Lower Body",
+              "reported_utc": "2026-12-26T16:42Z"
+            },
+            {
+              "name": "Ukko-Pekka Luukkonen",
+              "status": "Out",
+              "injury": "Lower Body",
+              "reported_utc": "2026-12-26T16:40Z"
+            },
+            {
+              "name": "Jason Zucker",
+              "status": "Injured Reserve",
+              "injury": "Upper Body",
+              "reported_utc": "2026-12-20T19:35Z"
+            },
+            {
+              "name": "Mattias Samuelsson",
+              "status": "Injured Reserve",
+              "injury": "Lower Body",
+              "reported_utc": "2026-12-18T16:21Z"
+            },
+            {
+              "name": "Noah Ostlund",
+              "status": "Injured Reserve",
+              "injury": "Lower Body",
+              "reported_utc": "2026-12-18T16:20Z"
+            }
+          ]
+        },
+        {
+          "team": "New Jersey Devils",
+          "players": [
+            {
+              "name": "Cody Glass",
+              "status": "Out",
+              "injury": "Upper Body",
+              "reported_utc": "2026-12-26T17:50Z"
+            },
+            {
+              "name": "Brett Pesce",
+              "status": "Injured Reserve",
+              "injury": "Neck",
+              "reported_utc": "2026-12-11T22:30Z"
+            },
+            {
+              "name": "Johnathan Kovacevic",
+              "status": "Injured Reserve",
+              "injury": "Ankle",
+              "reported_utc": "2026-12-04T17:06Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "id": "401892997",
+      "league": "nhl",
+      "away": "Toronto Maple Leafs",
+      "home": "Montreal Canadiens",
+      "date": "2026-12-27T00:00Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892997",
+      "recent": {
+        "MTL": [
+          {
+            "opponent": "CBJ",
+            "date": "2026-12-12T18:00Z",
+            "margin": 3.0,
+            "result": "W",
+            "score": "5-2"
+          },
+          {
+            "opponent": "EDM",
+            "date": "2026-12-15T00:30Z",
+            "margin": 3.0,
+            "result": "W",
+            "score": "4-1"
+          },
+          {
+            "opponent": "BUF",
+            "date": "2026-12-19T00:30Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "4-3 OT"
+          },
+          {
+            "opponent": "MIN",
+            "date": "2026-12-20T00:00Z",
+            "margin": 1.0,
+            "result": "W",
+            "score": "4-3 OT"
+          },
+          {
+            "opponent": "CBJ",
+            "date": "2026-12-23T00:00Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "4-3 OT"
+          }
+        ],
+        "TOR": [
+          {
+            "opponent": "MIN",
+            "date": "2026-12-16T01:00Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "3-2 OT"
+          },
+          {
+            "opponent": "NJD",
+            "date": "2026-12-18T00:30Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "2-1"
+          },
+          {
+            "opponent": "TBL",
+            "date": "2026-12-20T00:00Z",
+            "margin": -4.0,
+            "result": "L",
+            "score": "5-1"
+          },
+          {
+            "opponent": "WSH",
+            "date": "2026-12-21T19:00Z",
+            "margin": -3.0,
+            "result": "L",
+            "score": "3-0"
+          },
+          {
+            "opponent": "DET",
+            "date": "2026-12-23T00:00Z",
+            "margin": -3.0,
+            "result": "L",
+            "score": "6-3"
+          }
+        ]
+      },
+      "stats": {
+        "TOR": {
+          "avgGoalsAgainst": "3.36",
+          "avgShotsAgainst": "29.6",
+          "penaltyKillPct": "79.5",
+          "powerPlayGoalsAgainst": "24",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "2.77",
+          "avgShots": "26.7",
+          "powerPlayGoals": "23",
+          "powerPlayPct": "23.5",
+          "shortHandedGoals": "1",
+          "penaltyMinutes": "336"
+        },
+        "MTL": {
+          "avgGoalsAgainst": "3.03",
+          "avgShotsAgainst": "27.3",
+          "penaltyKillPct": "78.2",
+          "powerPlayGoalsAgainst": "29",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "2.87",
+          "avgShots": "27.0",
+          "powerPlayGoals": "18",
+          "powerPlayPct": "16.7",
+          "shortHandedGoals": "1",
+          "penaltyMinutes": "400"
+        }
+      },
+      "away_code": "TOR",
+      "home_code": "MTL",
+      "injury_feed": [
+        {
+          "team": "Montreal Canadiens",
+          "players": [
+            {
+              "name": "Ivan Demidov",
+              "status": "Out",
+              "injury": "Undisclosed",
+              "reported_utc": "2026-12-26T16:22Z"
+            },
+            {
+              "name": "Kaiden Guhle",
+              "status": "Injured Reserve",
+              "injury": "Upper Body",
+              "reported_utc": "2026-12-17T17:46Z"
+            }
+          ]
+        },
+        {
+          "team": "Toronto Maple Leafs",
+          "players": [
+            {
+              "name": "Marshall Rifai",
+              "status": "Injured Reserve",
+              "injury": "Lower Body",
+              "reported_utc": "2026-10-23T02:22Z"
+            },
+            {
+              "name": "Elvis Merzlikins",
+              "status": "Injured Reserve",
+              "injury": "Shoulder",
+              "reported_utc": "2026-09-29T14:24Z"
+            },
+            {
+              "name": "William Villeneuve",
+              "status": "Injured Reserve",
+              "injury": "Knee",
+              "reported_utc": "2026-09-29T04:30Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "id": "401892999",
+      "league": "nhl",
+      "away": "Pittsburgh Penguins",
+      "home": "Carolina Hurricanes",
+      "date": "2026-12-27T00:00Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892999",
+      "recent": {
+        "CAR": [
+          {
+            "opponent": "BOS",
+            "date": "2026-12-13T18:00Z",
+            "margin": 3.0,
+            "result": "W",
+            "score": "4-1"
+          },
+          {
+            "opponent": "CBJ",
+            "date": "2026-12-16T00:00Z",
+            "margin": 6.0,
+            "result": "W",
+            "score": "8-2"
+          },
+          {
+            "opponent": "UTA",
+            "date": "2026-12-18T02:00Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "1-0"
+          },
+          {
+            "opponent": "COL",
+            "date": "2026-12-19T02:00Z",
+            "margin": 1.0,
+            "result": "W",
+            "score": "4-3 OT"
+          },
+          {
+            "opponent": "VGK",
+            "date": "2026-12-22T03:00Z",
+            "margin": -3.0,
+            "result": "L",
+            "score": "4-1"
+          }
+        ],
+        "PIT": [
+          {
+            "opponent": "TBL",
+            "date": "2026-12-12T20:30Z",
+            "margin": 0,
+            "result": "W",
+            "score": "2-1 SO"
+          },
+          {
+            "opponent": "TBL",
+            "date": "2026-12-16T00:00Z",
+            "margin": 4.0,
+            "result": "W",
+            "score": "6-2"
+          },
+          {
+            "opponent": "LAK",
+            "date": "2026-12-18T00:00Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "3-2 OT"
+          },
+          {
+            "opponent": "SEA",
+            "date": "2026-12-19T00:00Z",
+            "margin": 1.0,
+            "result": "W",
+            "score": "5-4 OT"
+          },
+          {
+            "opponent": "BUF",
+            "date": "2026-12-23T00:00Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "4-3"
+          }
+        ]
+      },
+      "stats": {
+        "PIT": {
+          "avgGoalsAgainst": "3.41",
+          "avgShotsAgainst": "27.8",
+          "penaltyKillPct": "79.6",
+          "powerPlayGoalsAgainst": "19",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.03",
+          "avgShots": "27.9",
+          "powerPlayGoals": "17",
+          "powerPlayPct": "16.7",
+          "shortHandedGoals": "2",
+          "penaltyMinutes": "244"
+        },
+        "CAR": {
+          "avgGoalsAgainst": "2.11",
+          "avgShotsAgainst": "23.0",
+          "penaltyKillPct": "84.4",
+          "powerPlayGoalsAgainst": "17",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.97",
+          "avgShots": "34.0",
+          "powerPlayGoals": "30",
+          "powerPlayPct": "25.0",
+          "shortHandedGoals": "5",
+          "penaltyMinutes": "308"
+        }
+      },
+      "away_code": "PIT",
+      "home_code": "CAR",
+      "injury_feed": [
+        {
+          "team": "Carolina Hurricanes",
+          "players": []
+        },
+        {
+          "team": "Pittsburgh Penguins",
+          "players": [
+            {
+              "name": "Samuel Girard",
+              "status": "Injured Reserve",
+              "injury": "Lower Body",
+              "reported_utc": "2026-12-26T15:17Z"
+            },
+            {
+              "name": "Evgeni Malkin",
+              "status": "Day-To-Day",
+              "injury": "Upper Body",
+              "reported_utc": "2026-12-23T12:24Z"
+            },
+            {
+              "name": "Rickard Rakell",
+              "status": "Injured Reserve",
+              "injury": "Upper Body",
+              "reported_utc": "2026-12-18T18:29Z"
+            },
+            {
+              "name": "Blake Lizotte",
+              "status": "Injured Reserve",
+              "injury": "Lower Body",
+              "reported_utc": "2026-12-18T18:28Z"
+            },
+            {
+              "name": "Owen Pickering",
+              "status": "Out",
+              "injury": "Shoulder",
+              "reported_utc": "2026-12-16T18:54Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "id": "401893001",
+      "league": "nhl",
+      "away": "Winnipeg Jets",
+      "home": "Minnesota Wild",
+      "date": "2026-12-27T00:00Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401893001",
+      "recent": {
+        "MIN": [
+          {
+            "opponent": "WPG",
+            "date": "2026-12-12T20:30Z",
+            "margin": 2.0,
+            "result": "W",
+            "score": "3-1"
+          },
+          {
+            "opponent": "TOR",
+            "date": "2026-12-16T01:00Z",
+            "margin": 1.0,
+            "result": "W",
+            "score": "3-2 OT"
+          },
+          {
+            "opponent": "ANA",
+            "date": "2026-12-19T01:00Z",
+            "margin": 1.0,
+            "result": "W",
+            "score": "3-2"
+          },
+          {
+            "opponent": "MTL",
+            "date": "2026-12-20T00:00Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "4-3 OT"
+          },
+          {
+            "opponent": "LAK",
+            "date": "2026-12-23T01:00Z",
+            "margin": -6.0,
+            "result": "L",
+            "score": "9-3"
+          }
+        ],
+        "WPG": [
+          {
+            "opponent": "MIN",
+            "date": "2026-12-12T20:30Z",
+            "margin": -2.0,
+            "result": "L",
+            "score": "3-1"
+          },
+          {
+            "opponent": "STL",
+            "date": "2026-12-16T01:00Z",
+            "margin": 0,
+            "result": "W",
+            "score": "2-1 SO"
+          },
+          {
+            "opponent": "DAL",
+            "date": "2026-12-20T00:00Z",
+            "margin": 2.0,
+            "result": "W",
+            "score": "4-2"
+          },
+          {
+            "opponent": "DAL",
+            "date": "2026-12-20T22:00Z",
+            "margin": -2.0,
+            "result": "L",
+            "score": "5-3"
+          },
+          {
+            "opponent": "NSH",
+            "date": "2026-12-23T01:00Z",
+            "margin": 0,
+            "result": "W",
+            "score": "3-2 SO"
+          }
+        ]
+      },
+      "stats": {
+        "WPG": {
+          "avgGoalsAgainst": "3.10",
+          "avgShotsAgainst": "29.4",
+          "penaltyKillPct": "75.9",
+          "powerPlayGoalsAgainst": "26",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.03",
+          "avgShots": "27.2",
+          "powerPlayGoals": "23",
+          "powerPlayPct": "22.1",
+          "shortHandedGoals": "2",
+          "penaltyMinutes": "289"
+        },
+        "MIN": {
+          "avgGoalsAgainst": "2.69",
+          "avgShotsAgainst": "25.0",
+          "penaltyKillPct": "73.8",
+          "powerPlayGoalsAgainst": "27",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.46",
+          "avgShots": "29.3",
+          "powerPlayGoals": "30",
+          "powerPlayPct": "24.0",
+          "shortHandedGoals": "0",
+          "penaltyMinutes": "299"
+        }
+      },
+      "away_code": "WPG",
+      "home_code": "MIN",
+      "injury_feed": [
+        {
+          "team": "Minnesota Wild",
+          "players": [
+            {
+              "name": "Yakov Trenin",
+              "status": "Injured Reserve",
+              "injury": "Lower Body",
+              "reported_utc": "2026-12-12T20:33Z"
+            }
+          ]
+        },
+        {
+          "team": "Winnipeg Jets",
+          "players": [
+            {
+              "name": "Cole Koepke",
+              "status": "Out",
+              "injury": "Illness",
+              "reported_utc": "2026-12-26T17:23Z"
+            },
+            {
+              "name": "Nico Daws",
+              "status": "Injured Reserve",
+              "injury": "Undisclosed",
+              "reported_utc": "2026-12-25T23:18Z"
+            },
+            {
+              "name": "Gabriel Vilardi",
+              "status": "Injured Reserve",
+              "injury": "Undisclosed",
+              "reported_utc": "2026-12-25T23:13Z"
+            },
+            {
+              "name": "Elias Salomonsson",
+              "status": "Day-To-Day",
+              "injury": "Lower Body",
+              "reported_utc": "2026-12-23T12:24Z"
+            },
+            {
+              "name": "Dylan DeMelo",
+              "status": "Injured Reserve",
+              "injury": "Lower Body",
+              "reported_utc": "2026-12-10T16:38Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "id": "401893002",
+      "league": "nhl",
+      "away": "Vancouver Canucks",
+      "home": "Calgary Flames",
+      "date": "2026-12-27T03:00Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401893002",
+      "recent": {
+        "CGY": [
+          {
+            "opponent": "PHI",
+            "date": "2026-12-12T00:00Z",
+            "margin": -4.0,
+            "result": "L",
+            "score": "4-0"
+          },
+          {
+            "opponent": "BUF",
+            "date": "2026-12-16T00:00Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "4-3 OT"
+          },
+          {
+            "opponent": "TBL",
+            "date": "2026-12-18T00:00Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "4-3 OT"
+          },
+          {
+            "opponent": "FLA",
+            "date": "2026-12-19T18:00Z",
+            "margin": -3.0,
+            "result": "L",
+            "score": "4-1"
+          },
+          {
+            "opponent": "DAL",
+            "date": "2026-12-23T01:00Z",
+            "margin": -3.0,
+            "result": "L",
+            "score": "5-2"
+          }
+        ],
+        "VAN": [
+          {
+            "opponent": "LAK",
+            "date": "2026-12-13T03:00Z",
+            "margin": 1.0,
+            "result": "W",
+            "score": "3-2"
+          },
+          {
+            "opponent": "SJS",
+            "date": "2026-12-15T03:00Z",
+            "margin": -3.0,
+            "result": "L",
+            "score": "5-2"
+          },
+          {
+            "opponent": "ANA",
+            "date": "2026-12-17T02:00Z",
+            "margin": -2.0,
+            "result": "L",
+            "score": "4-2"
+          },
+          {
+            "opponent": "SJS",
+            "date": "2026-12-20T03:00Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "2-1"
+          },
+          {
+            "opponent": "UTA",
+            "date": "2026-12-22T02:00Z",
+            "margin": 4.0,
+            "result": "W",
+            "score": "5-1"
+          }
+        ]
+      },
+      "stats": {
+        "VAN": {
+          "avgGoalsAgainst": "4.23",
+          "avgShotsAgainst": "29.7",
+          "penaltyKillPct": "59.5",
+          "powerPlayGoalsAgainst": "47",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "2.59",
+          "avgShots": "23.0",
+          "powerPlayGoals": "24",
+          "powerPlayPct": "20.5",
+          "shortHandedGoals": "4",
+          "penaltyMinutes": "401"
+        },
+        "CGY": {
+          "avgGoalsAgainst": "3.63",
+          "avgShotsAgainst": "30.4",
+          "penaltyKillPct": "82.5",
+          "powerPlayGoalsAgainst": "20",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "2.47",
+          "avgShots": "27.9",
+          "powerPlayGoals": "18",
+          "powerPlayPct": "18.8",
+          "shortHandedGoals": "3",
+          "penaltyMinutes": "404"
+        }
+      },
+      "away_code": "VAN",
+      "home_code": "CGY",
+      "injury_feed": [
+        {
+          "team": "Calgary Flames",
+          "players": [
+            {
+              "name": "Zayne Parekh",
+              "status": "Out",
+              "injury": "Upper Body",
+              "reported_utc": "2026-12-26T18:23Z"
+            },
+            {
+              "name": "Brennan Othmann",
+              "status": "Injured Reserve",
+              "injury": "Upper Body",
+              "reported_utc": "2026-12-07T19:33Z"
+            },
+            {
+              "name": "Kevin Bahl",
+              "status": "Injured Reserve",
+              "injury": "Achilles",
+              "reported_utc": "2026-11-08T16:17Z"
+            }
+          ]
+        },
+        {
+          "team": "Vancouver Canucks",
+          "players": [
+            {
+              "name": "Elias Pettersson",
+              "status": "Out",
+              "injury": "Upper Body",
+              "reported_utc": "2026-12-22T05:11Z"
+            },
+            {
+              "name": "Jake DeBrusk",
+              "status": "Injured Reserve",
+              "injury": "Upper Body",
+              "reported_utc": "2026-12-19T20:48Z"
+            },
+            {
+              "name": "Zeev Buium",
+              "status": "Injured Reserve",
+              "injury": "Lower Body",
+              "reported_utc": "2026-12-07T18:39Z"
+            },
+            {
+              "name": "Filip Chytil",
+              "status": "Injured Reserve",
+              "injury": "Upper Body",
+              "reported_utc": "2026-12-03T18:32Z"
+            },
+            {
+              "name": "Guillaume Brisebois",
+              "status": "Injured Reserve",
+              "injury": "Undisclosed",
+              "reported_utc": "2026-11-13T22:59Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "id": "401893003",
+      "league": "nhl",
+      "away": "Utah Mammoth",
+      "home": "Los Angeles Kings",
+      "date": "2026-12-27T03:00Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401893003",
+      "recent": {
+        "LAK": [
+          {
+            "opponent": "DET",
+            "date": "2026-12-16T00:30Z",
+            "margin": -3.0,
+            "result": "L",
+            "score": "3-0"
+          },
+          {
+            "opponent": "PIT",
+            "date": "2026-12-18T00:00Z",
+            "margin": 1.0,
+            "result": "W",
+            "score": "3-2 OT"
+          },
+          {
+            "opponent": "CBJ",
+            "date": "2026-12-20T00:00Z",
+            "margin": 0,
+            "result": "L",
+            "score": "6-5 SO"
+          },
+          {
+            "opponent": "BUF",
+            "date": "2026-12-20T23:00Z",
+            "margin": -3.0,
+            "result": "L",
+            "score": "5-2"
+          },
+          {
+            "opponent": "MIN",
+            "date": "2026-12-23T01:00Z",
+            "margin": 6.0,
+            "result": "W",
+            "score": "9-3"
+          }
+        ],
+        "UTA": [
+          {
+            "opponent": "COL",
+            "date": "2026-12-15T02:00Z",
+            "margin": 1.0,
+            "result": "W",
+            "score": "3-2 OT"
+          },
+          {
+            "opponent": "NYI",
+            "date": "2026-12-16T02:00Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "3-2 OT"
+          },
+          {
+            "opponent": "CAR",
+            "date": "2026-12-18T02:00Z",
+            "margin": 1.0,
+            "result": "W",
+            "score": "1-0"
+          },
+          {
+            "opponent": "EDM",
+            "date": "2026-12-19T20:30Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "3-2 OT"
+          },
+          {
+            "opponent": "VAN",
+            "date": "2026-12-22T02:00Z",
+            "margin": -4.0,
+            "result": "L",
+            "score": "5-1"
+          }
+        ]
+      },
+      "stats": {
+        "UTA": {
+          "avgGoalsAgainst": "3.28",
+          "avgShotsAgainst": "25.7",
+          "penaltyKillPct": "74.6",
+          "powerPlayGoalsAgainst": "31",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.13",
+          "avgShots": "28.5",
+          "powerPlayGoals": "32",
+          "powerPlayPct": "25.8",
+          "shortHandedGoals": "6",
+          "penaltyMinutes": "417"
+        },
+        "LAK": {
+          "avgGoalsAgainst": "3.31",
+          "avgShotsAgainst": "28.1",
+          "penaltyKillPct": "74.0",
+          "powerPlayGoalsAgainst": "27",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.09",
+          "avgShots": "28.3",
+          "powerPlayGoals": "27",
+          "powerPlayPct": "25.5",
+          "shortHandedGoals": "2",
+          "penaltyMinutes": "390"
+        }
+      },
+      "away_code": "UTA",
+      "home_code": "LAK",
+      "injury_feed": [
+        {
+          "team": "Los Angeles Kings",
+          "players": [
+            {
+              "name": "Kevin Fiala",
+              "status": "Day-To-Day",
+              "injury": "Personal",
+              "reported_utc": "2026-12-23T12:24Z"
+            },
+            {
+              "name": "Darcy Kuemper",
+              "status": "Injured Reserve",
+              "injury": "Lower Body",
+              "reported_utc": "2026-12-18T19:06Z"
+            }
+          ]
+        },
+        {
+          "team": "Utah Mammoth",
+          "players": [
+            {
+              "name": "Michael Carcone",
+              "status": "Injured Reserve",
+              "injury": "Upper Body",
+              "reported_utc": "2026-11-25T22:58Z"
+            },
+            {
+              "name": "Maveric Lamoureux",
+              "status": "Injured Reserve",
+              "injury": "Shoulder",
+              "reported_utc": "2026-09-28T21:02Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "id": "401893004",
+      "league": "nhl",
+      "away": "Vegas Golden Knights",
+      "home": "San Jose Sharks",
+      "date": "2026-12-27T03:00Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401893004",
+      "recent": {
+        "SJS": [
+          {
+            "opponent": "LAK",
+            "date": "2026-12-12T03:00Z",
+            "margin": 3.0,
+            "result": "W",
+            "score": "5-2"
+          },
+          {
+            "opponent": "VAN",
+            "date": "2026-12-15T03:00Z",
+            "margin": 3.0,
+            "result": "W",
+            "score": "5-2"
+          },
+          {
+            "opponent": "VGK",
+            "date": "2026-12-17T03:00Z",
+            "margin": 0,
+            "result": "W",
+            "score": "4-3 SO"
+          },
+          {
+            "opponent": "VAN",
+            "date": "2026-12-20T03:00Z",
+            "margin": 1.0,
+            "result": "W",
+            "score": "2-1"
+          },
+          {
+            "opponent": "SEA",
+            "date": "2026-12-23T02:40Z",
+            "margin": 3.0,
+            "result": "W",
+            "score": "5-2"
+          }
+        ],
+        "VGK": [
+          {
+            "opponent": "TOR",
+            "date": "2026-12-13T00:00Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "4-3 OT"
+          },
+          {
+            "opponent": "SJS",
+            "date": "2026-12-17T03:00Z",
+            "margin": 0,
+            "result": "L",
+            "score": "4-3 SO"
+          },
+          {
+            "opponent": "NYI",
+            "date": "2026-12-19T03:00Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "3-2 OT"
+          },
+          {
+            "opponent": "CAR",
+            "date": "2026-12-22T03:00Z",
+            "margin": 3.0,
+            "result": "W",
+            "score": "4-1"
+          },
+          {
+            "opponent": "ANA",
+            "date": "2026-12-23T02:30Z",
+            "margin": -2.0,
+            "result": "L",
+            "score": "3-1"
+          }
+        ]
+      },
+      "stats": {
+        "VGK": {
+          "avgGoalsAgainst": "2.87",
+          "avgShotsAgainst": "26.0",
+          "penaltyKillPct": "79.4",
+          "powerPlayGoalsAgainst": "20",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.34",
+          "avgShots": "29.1",
+          "powerPlayGoals": "36",
+          "powerPlayPct": "28.8",
+          "shortHandedGoals": "7",
+          "penaltyMinutes": "324"
+        },
+        "SJS": {
+          "avgGoalsAgainst": "3.65",
+          "avgShotsAgainst": "30.2",
+          "penaltyKillPct": "69.4",
+          "powerPlayGoalsAgainst": "41",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "2.83",
+          "avgShots": "27.5",
+          "powerPlayGoals": "32",
+          "powerPlayPct": "23.7",
+          "shortHandedGoals": "4",
+          "penaltyMinutes": "455"
+        }
+      },
+      "away_code": "VGK",
+      "home_code": "SJS",
+      "injury_feed": [
+        {
+          "team": "San Jose Sharks",
+          "players": [
+            {
+              "name": "Ivar Stenberg",
+              "status": "Day-To-Day",
+              "injury": "Lower Body",
+              "reported_utc": "2026-12-23T23:18Z"
+            },
+            {
+              "name": "Michael Misa",
+              "status": "Day-To-Day",
+              "injury": "Upper Body",
+              "reported_utc": "2026-12-23T03:51Z"
+            },
+            {
+              "name": "Yaroslav Askarov",
+              "status": "Injured Reserve",
+              "injury": "Hand",
+              "reported_utc": "2026-12-20T17:52Z"
+            },
+            {
+              "name": "Igor Chernyshov",
+              "status": "Injured Reserve",
+              "injury": "Upper Body",
+              "reported_utc": "2026-12-14T19:55Z"
+            },
+            {
+              "name": "Quentin Musty",
+              "status": "Injured Reserve",
+              "injury": "Upper Body",
+              "reported_utc": "2026-11-15T23:51Z"
+            }
+          ]
+        },
+        {
+          "team": "Vegas Golden Knights",
+          "players": [
+            {
+              "name": "Rasmus Andersson",
+              "status": "Day-To-Day",
+              "injury": "Lower Body",
+              "reported_utc": "2026-12-23T12:24Z"
+            },
+            {
+              "name": "Victor Olofsson",
+              "status": "Day-To-Day",
+              "injury": "Undisclosed",
+              "reported_utc": "2026-12-23T12:24Z"
+            },
+            {
+              "name": "Brett Howden",
+              "status": "Injured Reserve",
+              "injury": "Arm",
+              "reported_utc": "2026-12-15T19:06Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "id": "401873145",
+      "league": "nfl",
+      "away": "Cincinnati Bengals",
+      "home": "Indianapolis Colts",
+      "date": "2026-12-26T21:30Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873145",
+      "recent": {
+        "IND": [
+          {
+            "opponent": "MIA",
+            "date": "2026-11-15T18:00Z",
+            "margin": 2.0,
+            "result": "W",
+            "score": "24-22"
+          },
+          {
+            "opponent": "HOU",
+            "date": "2026-11-20T01:15Z",
+            "margin": -23.0,
+            "result": "L",
+            "score": "26-3"
+          },
+          {
+            "opponent": "NYG",
+            "date": "2026-11-29T18:00Z",
+            "margin": -4.0,
+            "result": "L",
+            "score": "34-30"
+          },
+          {
+            "opponent": "PHI",
+            "date": "2026-12-13T18:00Z",
+            "margin": 27.0,
+            "result": "W",
+            "score": "27-0"
+          },
+          {
+            "opponent": "TEN",
+            "date": "2026-12-20T18:00Z",
+            "margin": -6.0,
+            "result": "L",
+            "score": "20-14"
+          }
+        ],
+        "CIN": [
+          {
+            "opponent": "WSH",
+            "date": "2026-11-24T01:15Z",
+            "margin": -2.0,
+            "result": "L",
+            "score": "22-20"
+          },
+          {
+            "opponent": "NO",
+            "date": "2026-11-29T18:00Z",
+            "margin": 10.0,
+            "result": "W",
+            "score": "19-9"
+          },
+          {
+            "opponent": "CLE",
+            "date": "2026-12-06T18:00Z",
+            "margin": -17.0,
+            "result": "L",
+            "score": "27-10"
+          },
+          {
+            "opponent": "KC",
+            "date": "2026-12-13T18:00Z",
+            "margin": 10.0,
+            "result": "W",
+            "score": "30-20"
+          },
+          {
+            "opponent": "CAR",
+            "date": "2026-12-20T18:00Z",
+            "margin": -25.0,
+            "result": "L",
+            "score": "45-20"
+          }
+        ]
+      },
+      "stats": {
+        "CIN": {
+          "totalPointsPerGame": "26.9",
+          "yardsPerGame": "376.3",
+          "passingYardsPerGame": "289.4",
+          "rushingYardsPerGame": "86.9",
+          "totalPointsPerGameAllowed": "22.6",
+          "yardsPerGameAllowed": "373.6",
+          "passingYardsPerGameAllowed": "247.9",
+          "rushingYardsPerGameAllowed": "125.7"
+        },
+        "IND": {
+          "totalPointsPerGame": "20.1",
+          "yardsPerGame": "305.8",
+          "passingYardsPerGame": "181.1",
+          "rushingYardsPerGame": "124.7",
+          "totalPointsPerGameAllowed": "25.1",
+          "yardsPerGameAllowed": "361.1",
+          "passingYardsPerGameAllowed": "229.6",
+          "rushingYardsPerGameAllowed": "131.5"
+        }
+      },
+      "away_code": "CIN",
+      "home_code": "IND",
+      "injury_feed": [
+        {
+          "team": "Indianapolis Colts",
+          "players": [
+            {
+              "name": "Justin Walley",
+              "status": "Out",
+              "injury": "Concussion",
+              "reported_utc": "2026-12-24T18:09Z"
+            },
+            {
+              "name": "CJ Allen",
+              "status": "Injured Reserve",
+              "injury": "Hamstring",
+              "reported_utc": "2026-12-22T19:32Z"
+            },
+            {
+              "name": "Grover Stewart",
+              "status": "Injured Reserve",
+              "injury": "Calf",
+              "reported_utc": "2026-12-22T19:24Z"
+            },
+            {
+              "name": "Alec Pierce",
+              "status": "Injured Reserve",
+              "injury": "Heel",
+              "reported_utc": "2026-12-22T16:45Z"
+            },
+            {
+              "name": "Will Mallory",
+              "status": "Injured Reserve",
+              "injury": "Hamstring",
+              "reported_utc": "2026-12-19T22:35Z"
+            }
+          ]
+        },
+        {
+          "team": "Cincinnati Bengals",
+          "players": [
+            {
+              "name": "Kyle Dugger",
+              "status": "Injured Reserve",
+              "injury": "Ankle",
+              "reported_utc": "2026-12-26T05:11Z"
+            },
+            {
+              "name": "Oren Burks",
+              "status": "Questionable",
+              "injury": "Groin",
+              "reported_utc": "2026-12-26T05:08Z"
+            },
+            {
+              "name": "Colbie Young",
+              "status": "Questionable",
+              "injury": "Ribs",
+              "reported_utc": "2026-12-24T20:31Z"
+            },
+            {
+              "name": "Chase Brown",
+              "status": "Questionable",
+              "injury": "Ankle",
+              "reported_utc": "2026-12-24T20:15Z"
+            },
+            {
+              "name": "Jonathan Allen",
+              "status": "Questionable",
+              "injury": "Personal",
+              "reported_utc": "2026-12-24T20:07Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "id": "401873147",
+      "league": "nfl",
+      "away": "Washington Commanders",
+      "home": "Minnesota Vikings",
+      "date": "2026-12-27T01:00Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873147",
+      "recent": {
+        "MIN": [
+          {
+            "opponent": "SF",
+            "date": "2026-11-23T01:20Z",
+            "margin": -25.0,
+            "result": "L",
+            "score": "35-10"
+          },
+          {
+            "opponent": "ATL",
+            "date": "2026-11-29T18:00Z",
+            "margin": 14.0,
+            "result": "W",
+            "score": "28-14"
+          },
+          {
+            "opponent": "CAR",
+            "date": "2026-12-06T21:25Z",
+            "margin": 13.0,
+            "result": "W",
+            "score": "30-17"
+          },
+          {
+            "opponent": "NE",
+            "date": "2026-12-11T01:15Z",
+            "margin": 1.0,
+            "result": "W",
+            "score": "10-9"
+          },
+          {
+            "opponent": "DET",
+            "date": "2026-12-21T01:20Z",
+            "margin": -3.0,
+            "result": "L",
+            "score": "27-24"
+          }
+        ],
+        "WSH": [
+          {
+            "opponent": "CIN",
+            "date": "2026-11-24T01:15Z",
+            "margin": 2.0,
+            "result": "W",
+            "score": "22-20"
+          },
+          {
+            "opponent": "ARI",
+            "date": "2026-11-29T21:25Z",
+            "margin": 10.0,
+            "result": "W",
+            "score": "27-17"
+          },
+          {
+            "opponent": "TEN",
+            "date": "2026-12-06T18:00Z",
+            "margin": -7.0,
+            "result": "L",
+            "score": "27-20"
+          },
+          {
+            "opponent": "HOU",
+            "date": "2026-12-13T18:00Z",
+            "margin": 3.0,
+            "result": "W",
+            "score": "22-19 OT"
+          },
+          {
+            "opponent": "ATL",
+            "date": "2026-12-20T18:00Z",
+            "margin": -1.0,
+            "result": "L",
+            "score": "22-21"
+          }
+        ]
+      },
+      "stats": {
+        "WSH": {
+          "totalPointsPerGame": "22.0",
+          "yardsPerGame": "338.1",
+          "passingYardsPerGame": "214.9",
+          "rushingYardsPerGame": "123.3",
+          "totalPointsPerGameAllowed": "23.4",
+          "yardsPerGameAllowed": "362.7",
+          "passingYardsPerGameAllowed": "261.6",
+          "rushingYardsPerGameAllowed": "101.1"
+        },
+        "MIN": {
+          "totalPointsPerGame": "19.9",
+          "yardsPerGame": "317.2",
+          "passingYardsPerGame": "214.6",
+          "rushingYardsPerGame": "102.6",
+          "totalPointsPerGameAllowed": "16.3",
+          "yardsPerGameAllowed": "305.4",
+          "passingYardsPerGameAllowed": "195.6",
+          "rushingYardsPerGameAllowed": "109.9"
+        }
+      },
+      "away_code": "WSH",
+      "home_code": "MIN",
+      "injury_feed": [
+        {
+          "team": "Minnesota Vikings",
+          "players": [
+            {
+              "name": "Kyle Van Noy",
+              "status": "Out",
+              "injury": "Hamstring",
+              "reported_utc": "2026-12-24T21:50Z"
+            },
+            {
+              "name": "James Pierre",
+              "status": "Questionable",
+              "injury": "Concussion",
+              "reported_utc": "2026-12-24T21:48Z"
+            },
+            {
+              "name": "Josh Oliver",
+              "status": "Injured Reserve",
+              "injury": "Biceps",
+              "reported_utc": "2026-12-24T21:46Z"
+            },
+            {
+              "name": "Gavin Bartholomew",
+              "status": "Injured Reserve",
+              "injury": "Knee - MCL",
+              "reported_utc": "2026-12-15T22:51Z"
+            },
+            {
+              "name": "Andrew Van Ginkel",
+              "status": "Injured Reserve",
+              "injury": "Shoulder",
+              "reported_utc": "2026-12-15T22:47Z"
+            }
+          ]
+        },
+        {
+          "team": "Washington Commanders",
+          "players": [
+            {
+              "name": "Frankie Luvu",
+              "status": "Questionable",
+              "injury": "Ankle",
+              "reported_utc": "2026-12-24T22:30Z"
+            },
+            {
+              "name": "Quan Martin",
+              "status": "Out",
+              "injury": "Groin",
+              "reported_utc": "2026-12-24T18:01Z"
+            },
+            {
+              "name": "Charles Omenihu",
+              "status": "Out",
+              "injury": "Calf",
+              "reported_utc": "2026-12-24T17:50Z"
+            },
+            {
+              "name": "Treylon Burks",
+              "status": "Out",
+              "injury": "Quadriceps",
+              "reported_utc": "2026-12-24T17:44Z"
+            },
+            {
+              "name": "Drew Stevens",
+              "status": "Injured Reserve",
+              "injury": "Hamstring",
+              "reported_utc": "2026-12-21T22:03Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "id": "401873153",
+      "league": "nfl",
+      "away": "San Francisco 49ers",
+      "home": "Kansas City Chiefs",
+      "date": "2026-12-27T21:25Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873153",
+      "recent": {
+        "KC": [
+          {
+            "opponent": "ARI",
+            "date": "2026-11-22T18:00Z",
+            "margin": 27.0,
+            "result": "W",
+            "score": "34-7"
+          },
+          {
+            "opponent": "BUF",
+            "date": "2026-11-27T01:20Z",
+            "margin": -3.0,
+            "result": "L",
+            "score": "13-10"
+          },
+          {
+            "opponent": "LAR",
+            "date": "2026-12-04T01:15Z",
+            "margin": 7.0,
+            "result": "W",
+            "score": "17-10"
+          },
+          {
+            "opponent": "CIN",
+            "date": "2026-12-13T18:00Z",
+            "margin": -10.0,
+            "result": "L",
+            "score": "30-20"
+          },
+          {
+            "opponent": "NE",
+            "date": "2026-12-22T01:15Z",
+            "margin": -3.0,
+            "result": "L",
+            "score": "23-20"
+          }
+        ],
+        "SF": [
+          {
+            "opponent": "MIN",
+            "date": "2026-11-23T01:20Z",
+            "margin": 25.0,
+            "result": "W",
+            "score": "35-10"
+          },
+          {
+            "opponent": "SEA",
+            "date": "2026-11-29T21:25Z",
+            "margin": 3.0,
+            "result": "W",
+            "score": "20-17"
+          },
+          {
+            "opponent": "NYG",
+            "date": "2026-12-06T18:00Z",
+            "margin": 10.0,
+            "result": "W",
+            "score": "33-23"
+          },
+          {
+            "opponent": "LAR",
+            "date": "2026-12-13T21:25Z",
+            "margin": 15.0,
+            "result": "W",
+            "score": "27-12"
+          },
+          {
+            "opponent": "LAC",
+            "date": "2026-12-18T01:15Z",
+            "margin": 10.0,
+            "result": "W",
+            "score": "31-21"
+          }
+        ]
+      },
+      "stats": {
+        "SF": {
+          "totalPointsPerGame": "30.5",
+          "yardsPerGame": "400.4",
+          "passingYardsPerGame": "264.7",
+          "rushingYardsPerGame": "135.7",
+          "totalPointsPerGameAllowed": "19.9",
+          "yardsPerGameAllowed": "323.7",
+          "passingYardsPerGameAllowed": "240.4",
+          "rushingYardsPerGameAllowed": "83.3"
+        },
+        "KC": {
+          "totalPointsPerGame": "24.1",
+          "yardsPerGame": "378.3",
+          "passingYardsPerGame": "253.6",
+          "rushingYardsPerGame": "124.7",
+          "totalPointsPerGameAllowed": "17.1",
+          "yardsPerGameAllowed": "313.4",
+          "passingYardsPerGameAllowed": "206.0",
+          "rushingYardsPerGameAllowed": "107.4"
+        }
+      },
+      "away_code": "SF",
+      "home_code": "KC",
+      "injury_feed": [
+        {
+          "team": "Kansas City Chiefs",
+          "players": [
+            {
+              "name": "Omarr Norman-Lott",
+              "status": "Out",
+              "injury": "Knee",
+              "reported_utc": "2026-12-26T05:00Z"
+            },
+            {
+              "name": "Felix Anudike-Uzomah",
+              "status": "Out",
+              "injury": "Elbow",
+              "reported_utc": "2026-12-25T23:26Z"
+            },
+            {
+              "name": "Creed Humphrey",
+              "status": "Questionable",
+              "injury": "Knee",
+              "reported_utc": "2026-12-23T18:03Z"
+            },
+            {
+              "name": "Melvin Smith Jr.",
+              "status": "Injured Reserve",
+              "injury": "Hand",
+              "reported_utc": "2026-12-17T01:53Z"
+            },
+            {
+              "name": "Tyquan Thornton",
+              "status": "Injured Reserve",
+              "injury": "Ankle",
+              "reported_utc": "2026-12-07T18:41Z"
+            }
+          ]
+        },
+        {
+          "team": "San Francisco 49ers",
+          "players": [
+            {
+              "name": "Dominick Puni",
+              "status": "Out",
+              "injury": "Knee",
+              "reported_utc": "2026-12-26T04:46Z"
+            },
+            {
+              "name": "Deommodore Lenoir",
+              "status": "Out",
+              "injury": "Knee - MCL",
+              "reported_utc": "2026-12-25T23:20Z"
+            },
+            {
+              "name": "Dre Greenlaw",
+              "status": "Questionable",
+              "injury": "Neck",
+              "reported_utc": "2026-12-25T23:18Z"
+            },
+            {
+              "name": "Deebo Samuel Sr.",
+              "status": "Out",
+              "injury": "Shoulder",
+              "reported_utc": "2026-12-25T21:18Z"
+            },
+            {
+              "name": "Mike Evans",
+              "status": "Out",
+              "injury": "Achilles",
+              "reported_utc": "2026-12-25T21:15Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "id": "401910192",
+      "league": "nba",
+      "away": "Detroit Pistons",
+      "home": "Chicago Bulls",
+      "date": "2026-12-27T01:00Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910192",
+      "recent": {
+        "CHI": [
+          {
+            "opponent": "UTAH",
+            "date": "2026-12-17T01:00Z",
+            "margin": 35.0,
+            "result": "W",
+            "score": "131-96"
+          },
+          {
+            "opponent": "SA",
+            "date": "2026-12-19T01:00Z",
+            "margin": 4.0,
+            "result": "W",
+            "score": "111-107"
+          },
+          {
+            "opponent": "DAL",
+            "date": "2026-12-20T01:00Z",
+            "margin": -21.0,
+            "result": "L",
+            "score": "128-107"
+          },
+          {
+            "opponent": "MIA",
+            "date": "2026-12-22T00:30Z",
+            "margin": -6.0,
+            "result": "L",
+            "score": "128-122"
+          },
+          {
+            "opponent": "MIA",
+            "date": "2026-12-24T00:30Z",
+            "margin": 33.0,
+            "result": "W",
+            "score": "143-110"
+          }
+        ],
+        "DET": [
+          {
+            "opponent": "PHX",
+            "date": "2026-12-17T00:00Z",
+            "margin": -12.0,
+            "result": "L",
+            "score": "120-108"
+          },
+          {
+            "opponent": "CLE",
+            "date": "2026-12-19T00:30Z",
+            "margin": 9.0,
+            "result": "W",
+            "score": "118-109"
+          },
+          {
+            "opponent": "BOS",
+            "date": "2026-12-21T01:00Z",
+            "margin": -3.0,
+            "result": "L",
+            "score": "118-115"
+          },
+          {
+            "opponent": "OKC",
+            "date": "2026-12-23T01:00Z",
+            "margin": 10.0,
+            "result": "W",
+            "score": "127-117"
+          },
+          {
+            "opponent": "ATL",
+            "date": "2026-12-24T00:00Z",
+            "margin": -27.0,
+            "result": "L",
+            "score": "129-102"
+          }
+        ]
+      },
+      "stats": {
+        "DET": {
+          "streak": "L1",
+          "avgPointsAgainst": "108.3",
+          "Last Ten Games": "4-6",
+          "avgPoints": "111.3",
+          "fieldGoalPct": "46",
+          "threePointFieldGoalPct": "37",
+          "avgRebounds": "40.5",
+          "avgAssists": "27.9",
+          "avgBlocks": "5.4",
+          "avgSteals": "9.3",
+          "avgTeamTurnovers": "0.6",
+          "avgTotalTurnovers": "14.0"
+        },
+        "CHI": {
+          "streak": "W1",
+          "avgPointsAgainst": "118.9",
+          "Last Ten Games": "5-5",
+          "avgPoints": "115.9",
+          "fieldGoalPct": "46",
+          "threePointFieldGoalPct": "36",
+          "avgRebounds": "42.7",
+          "avgAssists": "28.4",
+          "avgBlocks": "5.3",
+          "avgSteals": "8.1",
+          "avgTeamTurnovers": "0.9",
+          "avgTotalTurnovers": "16.0"
+        }
+      },
+      "away_code": "DET",
+      "home_code": "CHI",
+      "injury_feed": [
+        {
+          "team": "Chicago Bulls",
+          "players": [
+            {
+              "name": "Noa Essengue",
+              "status": "Day-To-Day",
+              "injury": "Hip",
+              "reported_utc": "2026-12-26T17:50Z"
+            },
+            {
+              "name": "Patrick Williams",
+              "status": "Out",
+              "injury": "Hamstring",
+              "reported_utc": "2026-12-26T17:46Z"
+            },
+            {
+              "name": "Caleb Wilson",
+              "status": "Out",
+              "injury": "Hand",
+              "reported_utc": "2026-12-26T17:38Z"
+            },
+            {
+              "name": "Jalen Smith",
+              "status": "Out",
+              "injury": "Calf",
+              "reported_utc": "2026-12-25T23:13Z"
+            }
+          ]
+        },
+        {
+          "team": "Detroit Pistons",
+          "players": [
+            {
+              "name": "Jalen Duren",
+              "status": "Out",
+              "injury": "Hamstring",
+              "reported_utc": "2026-12-25T22:58Z"
+            },
+            {
+              "name": "Cade Cunningham",
+              "status": "Out",
+              "injury": "Knee",
+              "reported_utc": "2026-12-10T20:24Z"
+            },
+            {
+              "name": "Taurean Prince",
+              "status": "Out",
+              "injury": "Knee",
+              "reported_utc": "2026-11-24T18:33Z"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "nhl_starters": {
+    "TBL": [
+      "Andrei Vasilevskiy",
+      "expected",
+      "unconfirmed"
+    ],
+    "FLA": [
+      "Jacob Markstrom",
+      "confirmed",
+      "2026-12-26T15:33:45Z"
+    ],
+    "NJD": [
+      "Connor Hellebuyck",
+      "confirmed",
+      "2026-12-26T17:37:43Z"
+    ],
+    "BUF": [
+      "Colten Ellis",
+      "expected",
+      "2026-12-26T15:34:19Z"
+    ],
+    "TOR": [
+      "Anthony Stolarz",
+      "expected",
+      "2026-12-26T16:31:28Z"
+    ],
+    "MTL": [
+      "Jakub Dobes",
+      "confirmed",
+      "2026-12-26T16:09:36Z"
+    ],
+    "PIT": [
+      "Arturs Silovs",
+      "confirmed",
+      "2026-12-26T17:19:47Z"
+    ],
+    "CAR": [
+      "Pyotr Kochetkov",
+      "expected",
+      "2026-12-26T15:31:12Z"
+    ],
+    "WPG": [
+      "Stuart Skinner",
+      "expected",
+      "unconfirmed"
+    ],
+    "MIN": [
+      "Jesper Wallstedt",
+      "confirmed",
+      "2026-12-26T16:27:41Z"
+    ],
+    "VAN": [
+      "Leevi Merilinen",
+      "expected",
+      "2026-12-26T18:15:11Z"
+    ],
+    "CGY": [
+      "Dustin Wolf",
+      "confirmed",
+      "2026-12-26T16:43:21Z"
+    ],
+    "UTA": [
+      "Karel Vejmelka",
+      "expected",
+      "unconfirmed"
+    ],
+    "LAK": [
+      "Anton Forsberg",
+      "expected",
+      "unconfirmed"
+    ],
+    "VGK": [
+      "Adin Hill",
+      "expected",
+      "unconfirmed"
+    ],
+    "SJS": [
+      "Alex Nedeljkovic",
+      "expected",
+      "unconfirmed"
+    ]
+  },
+  "starter_source": "https://www.dailyfaceoff.com/starting-goalies/2026-12-26",
+  "weather": {
+    "source": "https://api.weather.gov/gridpoints/EAX/47,49/forecast/hourly",
+    "updated_utc": "2026-12-26T18:26:32Z",
+    "retrieved_utc": "2026-12-26T18:55:19Z",
+    "kickoff_hour_local": "2026-12-27T15:00:00-06:00",
+    "temperature_f": 45,
+    "wind_mph": 0,
+    "precip_pct": 0
+  }
+}
